@@ -1,4 +1,11 @@
-# EtherRoute: Userspace Network Router and Transport Protocol Stack
+# EtherRoute
+
+EtherRoute is an experimental Java 21 user-space networking and protocol-simulation project. It explores IPv4/Ethernet parsing, route lookup, transport-state models, and loopback-oriented network simulation.
+
+## Scope and limitations
+
+EtherRoute is not a host router, kernel networking stack, or production TCP/IP implementation. Its simulated packet and transport behavior must not be treated as RFC-compliant interoperability or a security boundary. Run tests only in controlled local environments; do not use it to route or intercept third-party traffic.
+
 
 EtherRoute is a high-performance, zero-dependency userspace network router and reliable transport protocol stack implemented entirely in Java 21. It provides deterministic packet routing, custom Ethernet/IPv4 packet parsing, longest-prefix match routing tables, non-blocking I/O multiplexing, sliding-window flow control, congestion management, and an integrated network impairment simulation harness.
 
